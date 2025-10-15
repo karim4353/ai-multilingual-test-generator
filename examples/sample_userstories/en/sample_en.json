@@ -1,0 +1,20 @@
+[
+  {
+    "id": "US-001",
+    "title": "Save to wishlist",
+    "text": "As a buyer, I want to save items to my wishlist so I can purchase them later",
+    "acceptance": [
+      "Item appears in wishlist",
+      "User can remove item from wishlist"
+    ]
+  },
+  {
+    "id": "US-002",
+    "title": "Apply coupon at checkout",
+    "text": "As a shopper, I want to apply a coupon code at checkout so I receive a discount",
+    "acceptance": [
+      "Discount applied to order total",
+      "Invalid coupons are rejected"
+    ]
+  }
+]

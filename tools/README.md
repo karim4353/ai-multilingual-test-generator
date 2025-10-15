@@ -1,0 +1,1 @@
+Tools: run_demo.sh will start the local demo (service + UI).

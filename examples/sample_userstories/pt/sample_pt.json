@@ -1,0 +1,11 @@
+[
+  {
+    "id": "US-201",
+    "title": "Salvar favorito",
+    "text": "Como comprador, quero salvar produtos nos favoritos para comprar depois",
+    "acceptance": [
+      "Produto é adicionado aos favoritos",
+      "Usuário pode remover produto dos favoritos"
+    ]
+  }
+]

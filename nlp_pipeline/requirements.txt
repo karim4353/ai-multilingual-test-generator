@@ -1,0 +1,6 @@
+spacy>=3.5
+transformers
+sentence-transformers
+langdetect
+scikit-learn
+regex

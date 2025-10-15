@@ -1,0 +1,14 @@
+README.md — overview, quickstart & safety notes
+docs/ — architecture, integration & evaluation docs
+examples/ — sample user stories (en/fr/pt) and defects
+nlp_pipeline/ — parser & generator
+prioritization/ — scorer & trainer
+adapters/ — Jira/Confluence adapter templates
+service/ — FastAPI microservice
+ui/ — Streamlit reviewer UI
+feedback_loop/ — incremental updater
+notebooks/ — demo & experiments
+tests/ — unit & integration tests
+tools/ — run_demo.sh and helper scripts
+ci/ — GitHub Actions workflows
+package_manifest.txt — descriptions

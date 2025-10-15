@@ -1,0 +1,11 @@
+[
+  {
+    "id": "US-101",
+    "title": "Ajouter au panier",
+    "text": "En tant qu'acheteur, je veux ajouter un produit à mon panier afin de pouvoir l'acheter plus tard",
+    "acceptance": [
+      "Le produit apparaît dans le panier",
+      "La quantité peut être ajustée"
+    ]
+  }
+]
